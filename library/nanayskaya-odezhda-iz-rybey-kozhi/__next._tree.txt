@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/3hyg8wrk8wvnk.css","style"]
+:HL["/_next/static/chunks/0ndj5v2e5ledj.css","style"]
 :HC["/",""]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"nanayskaya-odezhda-iz-rybey-kozhi","s":["starinnye-remesla"]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"library","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(public)","h":96,"c":"$Q2"}]]
-0:{"b":"9h9K7eY2KiJcY71eYDEj1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"HI942c-YunhXm0VEtLFEQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
